@@ -1,3 +1,5 @@
+# Installing Protege HyperGraphDB Extensions
+
 The currently supported version of Protege is 4.3 which can be downloaded from here:
 
 http://protegewiki.stanford.edu/wiki/Protege_Desktop_Old_Versions#Protege_4
